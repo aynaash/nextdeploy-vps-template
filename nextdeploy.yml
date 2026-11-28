@@ -48,9 +48,9 @@ app:
 # -----
 servers:
   - name: "production-01" # [REQUIRED] Friendly name for the server
-    host: ${VPS_HOST} # [REQUIRED] IP or hostname of the server (injected from VPS_HOST secret in CI)
+    host: 143.110.207.165 # [REQUIRED] IP/hostname, or ${VPS_HOST} (or omit & run 'nextdeploy creds set vps')
     username: root # [REQUIRED] SSH user (e.g., ubuntu, debian, root)
-    key_path: ~/.ssh/id_ed25519	  # [REQUIRED] Path to your private SSH key
+    key_path: ~/.ssh/id_ed25519	   # [REQUIRED] Path to your private SSH key
     # password: "" # Optional: SSH password (key_path takes precedence)
 
 # -----

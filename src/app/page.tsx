@@ -136,7 +136,7 @@ export default async function Home() {
             <h1 className="mt-8 text-[2.6rem] font-bold leading-[0.95] tracking-tight sm:text-6xl lg:text-[4.5rem]">
               Ship full-stack
               <br />
-              apps to a box
+              apps to any vps
               <br />
               you{" "}
               <span className="box-decoration-clone bg-[#006600] px-2 text-[#faf8f3]">
