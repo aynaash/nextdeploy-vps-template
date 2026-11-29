@@ -192,7 +192,7 @@ export default async function Home() {
             </div>
 
             <h1 className="mt-8 font-serif text-[2.75rem] font-semibold leading-[0.92] tracking-[-0.02em] sm:text-6xl lg:text-[4.75rem]">
-              Ship full-stack
+              Ship full-stack nextjs
               <br />
               apps to any vps
               <br />
