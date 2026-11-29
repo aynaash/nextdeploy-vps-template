@@ -231,7 +231,7 @@ export default async function Home() {
                 href="https://github.com/aynaash/nextdeploy-template"
                 external
               >
-                Source ↗
+                Source code ↗
               </Button>
             </div>
           </div>
